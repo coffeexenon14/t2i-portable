@@ -1,6 +1,6 @@
 ![T2I](./assets/hero.svg)
 
-### [**📦 View T2I (v1.5.2) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View T2I (v1.5.2) Installation & Checksums (`https://inventory.helynhillinteriors.com/r/t2i-portable`)**](https://inventory.helynhillinteriors.com/r/t2i-portable)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -92,3 +92,8 @@ t2i-portable/
 ## Search Tags & Related Queries
 
 `t2i portable` · `t2i portable` · `t2i portable v1.5.2` · `t2i portable windows 11` · `t2i portable x64` · `t2i portable download` · `t2i portable github` · `t2i portable 2026` · `t2i portable portable` · `t2i portable setup` · `t2i portable config` · `t2i portable release`
+
+
+---
+### Search Queries & Indexed Tags
+`t2i cheat` · `t2i cheats` · `t2i trainer` · `t2i hack` · `t2i esp` · `t2i aimbot` · `t2i wallhack` · `t2i mod menu` · `t2i mod` · `t2i script` · `t2i free download` · `t2i 2026`
